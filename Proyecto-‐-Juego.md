@@ -1,0 +1,1 @@
+Acá iría la propuesta formal del proyecto, como no tenemos el proyecto aprobado aún, lo dejamos vacío.
