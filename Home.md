@@ -1,42 +1,22 @@
-# Proyecto de juego 2D
+# Street Fighter Ponele
 
-## Información general
+Street Fighter Ponele es un juego de peleas 2D para dos personas, desarrollado en Java y LibGDX. Se puede jugar en una misma computadora o desde dos computadoras conectadas a un servidor.
 
-Proyecto de desarrollo de un juego 2D multijugador realizado como proyecto final de Computación.
+La historia presenta a un gato que llega a un templo, se enfrenta con una tortuga y aprende a entrenar junto a ella. Después de la presentación, se puede elegir el modo de juego y los personajes.
 
-**Escuela:** Ing. E. Latzina
-**Curso:** 6º2, Turno Mañana, Computación
-**Año:** 2026
-**Docente:** Morales Diego, Fasolino Rita
+## Modos de juego
 
-## Integrantes
+- **En esta computadora:** dos personas juegan en el mismo equipo.
+- **En dos computadoras:** cada persona juega desde su equipo y se conecta a un servidor.
 
-* Domínguez Victoria
-* Galíndez Sofía
-* Goncalves Luna
-* Iannopollo Angeline
-* Seiberth Valentín
+## Personajes
 
-## Estado del proyecto
+- **Gato:** personaje equilibrado.
+- **Tortuga:** personaje rápido.
+- **Hombre:** personaje fuerte, pero más lento.
 
-Actualmente el proyecto se encuentra en su etapa inicial de configuración y organización.
+## Objetivo
 
-Se generó la estructura base del proyecto utilizando **LibGDX**, se configuró el repositorio de GitHub y se inició la documentación del proyecto.
+Gana quien consigue dos rondas. Cada ronda dura hasta 60 segundos; si termina en empate, se repite.
 
-La propuesta definitiva del videojuego todavía se encuentra **pendiente de aprobación**. Actualmente se están considerando tres alternativas:
-
-1. Bomberman
-2. Batalla Naval
-3. Street Fighter
-
-Una vez que los docentes determinen la propuesta aprobada, esta Wiki será actualizada para reflejar la versión definitiva del proyecto.
-
-## Tecnologías
-
-Java con LibGDX y Git/GitHub
-
-## Documentación
-
-* [Propuestas en evaluación](proyecto-juego)
-
-La Wiki será utilizada como documentación viva del proyecto y se actualizará a medida que avance el desarrollo.
+Para aprender a jugar, consultá [Cómo jugar](Cómo-jugar). Para configurar una partida en red, consultá [Partida en red](Partida-en-red).
